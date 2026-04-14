@@ -1,0 +1,166 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ancilla Catholic Hospital - Invoice</title>
+
+<style>
+    body {
+        font-family: "Times New Roman", serif;
+        background: #f2f2f2;
+        margin: 0;
+        padding: 0;
+    }
+
+    .page {
+        width: 800px;
+        margin: 30px auto;
+        background: white;
+        padding: 40px;
+        position: relative;
+        box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    }
+
+    .watermark {
+        position: absolute;
+        top: 40%;
+        left: 50%;
+        transform: translate(-50%, -50%) rotate(-25deg);
+        font-size: 50px;
+        color: rgba(0,128,0,0.08);
+        font-weight: bold;
+        white-space: nowrap;
+        pointer-events: none;
+    }
+
+    h1 {
+        text-align: center;
+        color: green;
+        margin-bottom: 5px;
+    }
+
+    .sub {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .section {
+        margin-top: 20px;
+    }
+
+    .title {
+        font-weight: bold;
+        border-bottom: 1px solid #ccc;
+        margin-bottom: 10px;
+        padding-bottom: 5px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    table, th, td {
+        border: 1px solid #ccc;
+    }
+
+    th, td {
+        padding: 10px;
+        text-align: left;
+    }
+
+    .stamp {
+        margin-top: 40px;
+        text-align: center;
+        color: white;
+        background: green;
+        display: inline-block;
+        padding: 10px 20px;
+        border-radius: 5px;
+        font-weight: bold;
+    }
+
+    .btn {
+        margin-top: 20px;
+        padding: 10px;
+        background: green;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+    <div class="watermark">ANCILLA CATHOLIC HOSPITAL</div>
+
+    <h1>✚ ANCILLA CATHOLIC HOSPITAL ✚</h1>
+    <div class="sub">3, Muyiwa Olojo St | 09065637111</div>
+
+    <div class="section">
+        <div class="title">PATIENT DETAILS</div>
+        <p><b>Name:</b> Eva Jane Miracle</p>
+        <p><b>Diagnosis:</b> Submandibular Gland Swelling (Under the Jaw)</p>
+        <p><b>Doctor:</b> Dr. Wisdom Inalegwu Idoko</p>
+    </div>
+
+    <div class="section">
+        <div class="title">COST BREAKDOWN</div>
+
+        <table>
+            <tr>
+                <th>Description</th>
+                <th>Amount (₦)</th>
+            </tr>
+            <tr>
+                <td>Surgical Procedure</td>
+                <td>600,000</td>
+            </tr>
+            <tr>
+                <td>Medications / Drugs</td>
+                <td>150,000</td>
+            </tr>
+            <tr>
+                <td>Laboratory Tests</td>
+                <td>100,000</td>
+            </tr>
+            <tr>
+                <td>Hospital Admission & Care</td>
+                <td>150,000</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <div class="title">TOTAL</div>
+        <h2>₦1,000,000</h2>
+    </div>
+
+    <div class="section">
+        <div class="title">PAYMENT STRUCTURE</div>
+        <p>Deposit Before Surgery: ₦500,000</p>
+        <p>Balance After Surgery: ₦500,000</p>
+    </div>
+
+    <button class="btn" onclick="downloadPDF()">Download Receipt</button>
+
+    <div class="section">
+        <div class="stamp">APPROVED & STAMPED</div>
+    </div>
+
+</div>
+
+<script>
+function downloadPDF() {
+    window.print();
+}
+</script>
+
+</body>
+</html>
